@@ -1,0 +1,3 @@
+1.0.1 (2026-12-05)
+- Fix a blank line being shown twice when it fell at the end of a page.
+- Treat Windows line endings and tabs as spaces, so books saved on Windows page correctly too.
